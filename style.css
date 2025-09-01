@@ -1,0 +1,66 @@
+body {
+    background-color: #E7E7E7;
+    font-family: monospace;
+    text-align: center;
+    align-items: center;
+}
+
+.container {
+    margin-top: 10px;
+    min-width: 400px;
+}
+
+.input-expenses {
+    width: 375px;
+    height: 30px;
+    margin-bottom: 10px;
+    padding-left: 5px;
+    border-style: none;
+    border-color: #E7E7E7;
+}
+
+.buttons {
+    gap: 5px;
+}
+
+.add-expenses {
+    width: 120px;
+    background-color: #485696;
+    border-color: #485696;
+    border-style: none;
+    height: 25px;
+    color: #E7E7E7;
+    font-weight: bold;
+    cursor: grab;
+}
+
+.add-income {
+    width: 120px;
+    background-color: #F24C00;
+    border-color: #F24C00;
+    border-style: none;
+    height: 25px;
+    color: #E7E7E7;
+    font-weight: bold;
+    cursor: grab;
+}
+
+.delete {
+    width: 120px;
+    background-color: gray;
+    border-color: gray;
+    border-style: none;
+    height: 25px;
+    color: #E7E7E7;
+    font-weight: bold;
+    cursor: grab;
+}
+
+.expense-list {
+    text-align: left;
+    margin-left: 15px;
+}
+
+.text-class {
+    font-size: 10pt;
+}
